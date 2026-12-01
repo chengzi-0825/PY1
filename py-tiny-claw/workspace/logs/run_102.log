@@ -1,0 +1,6 @@
+2026-11-02 10:02:11 INFO  [main] load dataset id=102 student=李四 path=/data/hw03/102
+2026-11-02 10:02:12 INFO  [parse] rows=980 cols=8 missing=13
+2026-11-02 10:02:20 INFO  [train] epoch=1 loss=0.901 acc=0.701
+2026-11-02 10:03:40 WARN  [train] loss 波动较大，建议把 learning_rate 从 1e-3 降到 3e-4
+2026-11-02 10:04:12 ERROR [eval] CUDA out of memory (batch_size=128)
+2026-11-02 10:04:12 ERROR [main] 进程退出，exit_code=137

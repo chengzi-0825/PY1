@@ -1,0 +1,7 @@
+2026-11-02 09:12:03 INFO  [main] load dataset id=101 student=张三 path=/data/hw03/101
+2026-11-02 09:12:04 INFO  [parse] rows=1200 cols=8 missing=0
+2026-11-02 09:12:05 WARN  [parse] 第 87 行 label 为空，已跳过
+2026-11-02 09:12:09 INFO  [train] epoch=1 loss=0.842 acc=0.713
+2026-11-02 09:13:21 INFO  [train] epoch=5 loss=0.318 acc=0.862
+2026-11-02 09:13:40 INFO  [eval] test_acc=0.874 f1=0.869
+2026-11-02 09:13:40 INFO  [done] total_time=97s

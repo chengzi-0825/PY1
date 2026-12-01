@@ -1,0 +1,10 @@
+💻 终端模式已启动，输入你的问题（输入 exit 退出）
+   工作目录：C:\Users\Lenovo\Desktop\py-tiny-claw\workspace
+   模型：deepseek-chat　慢思考：开　工具：read_file, write_file, edit_file, bash
+
+👤 你: 
+👤 你: 帮我看一下 workspace 目录里有哪些文件
+
+⚠️  模型调用失败：HTTP 402: {"error":{"message":"Insufficient Balance (request_id: e34b58f7-5a6f-4237-b95e-b9a5c2ebf220)","type":"insufficient_balance_error","param":null,"code":"invalid_request_error"}}
+请检查网络或 .env 配置后重新输入。
+👤 你: 

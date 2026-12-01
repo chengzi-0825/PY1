@@ -1,0 +1,7 @@
+# 助教批改脚本配置（作业 03：图像分类）
+project: se-hw03
+python: python
+batch_size: 32
+learning_rate: 0.001
+random_seed: 42
+output_dir: outputs

@@ -1,0 +1,2 @@
+# TinyClaw 依赖：只需要一个发 HTTP 请求的库
+requests>=2.31

@@ -1,0 +1,6 @@
+2026-11-02 11:20:01 INFO  [main] load dataset id=103 student=王五 path=/data/hw03/103
+2026-11-02 11:20:02 INFO  [parse] rows=1500 cols=8 missing=0
+2026-11-02 11:22:48 INFO  [train] epoch=10 loss=0.156 acc=0.924
+2026-11-02 11:22:55 INFO  [eval] test_acc=0.931 f1=0.928
+2026-11-02 11:22:55 INFO  [done] total_time=174s
+2026-11-02 11:22:55 INFO  [save] model -> outputs/model_103.pt
